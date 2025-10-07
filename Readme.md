@@ -16,7 +16,7 @@ Automatically closes Twitch tabs when streamers go offline. Lightweight, fast, a
 - Skips non-channel pages like directory, videos, or clips
 
 ## Privacy
-See [PRIVACY.md](PRIVACY.md) for details. This extension does not collect or transmit any personal data.
+See [PRIVACY.md]([PRIVACY.md](https://github.com/KeplerXG/TwitchTabCloser/blob/main/Privacy.md)) for details. This extension does not collect or transmit any personal data.
 
 ## License
 MIT
